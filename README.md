@@ -14,6 +14,8 @@
 - **Вкладка «Обновления»**: проверка новых версий и обновление в один клик прямо с GitHub Releases.
 
 ## Скачать и проверить безопасность
-- **Последняя версия:** [VOIDCLEAN v1.3.2 (Releases)](https://github.com/whitedurz/voidclean/releases/latest)
-- **SHA-256 (VOIDCLEAN.exe):** `b0fddebe2b0ea53b2257622861cf7cd94ab61069b2d4f0fdfef1d81bf5d2783c`
-- **Отчёт VirusTotal:** [Открыть проверку на VirusTotal](https://www.virustotal.com/gui/file/b0fddebe2b0ea53b2257622861cf7cd94ab61069b2d4f0fdfef1d81bf5d2783c)
+- **Последняя версия:** [VOIDCLEAN v1.3.3 (Releases)](https://github.com/whitedurz/voidclean/releases/latest)
+- **SHA-256 (VOIDCLEAN.exe):** `7bdbcad007965c36292d16ee1324e0e9923bbd009ee64fa96128506e7d2865c6`
+- **Отчёт VirusTotal:** [Открыть проверку на VirusTotal](https://www.virustotal.com/gui/file/7bdbcad007965c36292d16ee1324e0e9923bbd009ee64fa96128506e7d2865c6)
+
+> **Примечание по VirusTotal:** из-за упаковки в один файл (PyInstaller) без платной цифровой подписи 1–2 малоизвестных AI-сканера (например, Bkav Pro / SecureAge) могут давать ложную тревогу на сам упаковщик. Основные антивирусы (Microsoft Defender, Kaspersky, ESET, Bitdefender, Dr.Web, Malwarebytes) показывают чисто.
