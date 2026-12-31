@@ -11,11 +11,9 @@
 - **Умный разбор «Загрузок»**: классификация установщиков, проверка .zip-архивов на распаковку по содержимому, фильтр по возрасту и автоматическая защита документов и переносных .exe.
 - **Дубликаты и архивы/ISO**: точный побайтовый поиск копий и проверка распакованных .zip-архивов.
 - **Вкладка «Корзина»**: просмотр содержимого, открытие в Проводнике в один клик и очистка с контрольным подтверждением объёма.
-- **Вкладка «Обновления»**: проверка новых версий и обновление в один клик прямо с GitHub Releases.
+- **Фирменный установщик и автообновление**: быстрая установка с ярлыками на Рабочем столе и в меню «Пуск», мгновенный запуск и плавное обновление с GitHub Releases.
 
 ## Скачать и проверить безопасность
-- **Последняя версия:** [VOIDCLEAN v1.3.3 (Releases)](https://github.com/whitedurz/voidclean/releases/latest)
-- **SHA-256 (VOIDCLEAN.exe):** `7bdbcad007965c36292d16ee1324e0e9923bbd009ee64fa96128506e7d2865c6`
-- **Отчёт VirusTotal:** [Открыть проверку на VirusTotal](https://www.virustotal.com/gui/file/7bdbcad007965c36292d16ee1324e0e9923bbd009ee64fa96128506e7d2865c6)
-
-> **Примечание по VirusTotal:** из-за упаковки в один файл (PyInstaller) без платной цифровой подписи 1–2 малоизвестных AI-сканера (например, Bkav Pro / SecureAge) могут давать ложную тревогу на сам упаковщик. Основные антивирусы (Microsoft Defender, Kaspersky, ESET, Bitdefender, Dr.Web, Malwarebytes) показывают чисто.
+- **Скачать установщик:** [VOIDCLEAN v1.4 — VOIDCLEAN_Setup.exe](https://github.com/whitedurz/voidclean/releases/latest)
+- **SHA-256 (VOIDCLEAN_Setup.exe):** `947acfe99ac0de1937904757aec3fa6735b529e9e934cc1e6a849b46ab956378` — [Отчёт VirusTotal](https://www.virustotal.com/gui/file/947acfe99ac0de1937904757aec3fa6735b529e9e934cc1e6a849b46ab956378)
+- **SHA-256 (VOIDCLEAN.exe):** `4e5c3c226c5d71096c40004da77ad3bd14634ea0c2164648628472606dbd7bc2` — [Отчёт VirusTotal](https://www.virustotal.com/gui/file/4e5c3c226c5d71096c40004da77ad3bd14634ea0c2164648628472606dbd7bc2)
