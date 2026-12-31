@@ -5,7 +5,7 @@
 *created by whitedurz*
 
 ## Основные возможности
-- **Тяжёлые видео со встроенным мини-плеером**: предпросмотр прямо внутри окна (перемотка, пауза, ±10с, звук, разрешение/кодек), сортировка по весу/дате, поиск по названию и дате (например age 28.08) и сжатие видео через **FFmpeg** без удаления записи.
+- **Тяжёлые видео со встроенным мини-плеером**: предпросмотр прямо внутри окна (перемотка, пауза, ±10с, звук, разрешение/кодек), мгновенная сортировка по весу/дате, поиск по названию и дате (например age 28.08) и сжатие видео через **FFmpeg** без удаления записи.
 - **Игры целиком** (Steam, Epic Games, реестр Windows): отображает полный объём игры, сортировка по весу/дате/имени, официальный деинсталлятор или добавление в очередь.
 - **Безопасный кэш и мусор**: Корзина Windows, TEMP, кэш шейдеров NVIDIA/DirectX, кэш Discord, Telegram, браузеров и Steam.
 - **Умный разбор «Загрузок»**: классификация установщиков, проверка .zip-архивов на распаковку по содержимому, фильтр по возрасту, сортировка и защита документов и переносных .exe.
@@ -14,6 +14,6 @@
 - **Фирменный установщик и автообновление**: быстрая установка с ярлыками на Рабочем столе и в меню «Пуск», мгновенный запуск и плавное обновление с GitHub Releases.
 
 ## Скачать и проверить безопасность
-- **Скачать установщик:** [VOIDCLEAN v1.4.2 — VOIDCLEAN_Setup.exe](https://github.com/whitedurz/voidclean/releases/latest)
-- **SHA-256 (VOIDCLEAN_Setup.exe):** `eab7ef2279dc90dc7366cfa21848192b33373a7127a6c4bc248b684e13acf988` — [Отчёт VirusTotal](https://www.virustotal.com/gui/file/eab7ef2279dc90dc7366cfa21848192b33373a7127a6c4bc248b684e13acf988)
-- **SHA-256 (VOIDCLEAN.exe):** `ca9e2b13144226d651bf949ec17def46ac60e18a155f110f4dae1fff87a34d62` — [Отчёт VirusTotal](https://www.virustotal.com/gui/file/ca9e2b13144226d651bf949ec17def46ac60e18a155f110f4dae1fff87a34d62)
+- **Скачать установщик:** [VOIDCLEAN v1.4.3 — VOIDCLEAN_Setup.exe](https://github.com/whitedurz/voidclean/releases/latest)
+- **SHA-256 (VOIDCLEAN_Setup.exe):** `dce5d1b0e4ee4618f64e3502c997b46412270dda559cbddd72185a94441e8dd9` — [Отчёт VirusTotal](https://www.virustotal.com/gui/file/dce5d1b0e4ee4618f64e3502c997b46412270dda559cbddd72185a94441e8dd9)
+- **SHA-256 (VOIDCLEAN.exe):** `720da6a51fd5fbc2a29c1bb27b415310cee67abbba4166d902a71fce264f2be0` — [Отчёт VirusTotal](https://www.virustotal.com/gui/file/720da6a51fd5fbc2a29c1bb27b415310cee67abbba4166d902a71fce264f2be0)
